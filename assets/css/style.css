@@ -1,0 +1,109 @@
+:root {
+    --primary: #4f46e5;
+    --primary-dark: #4338ca;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --bg-light: #f8fafc;
+}
+
+body {
+    background-color: var(--bg-light);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar-brand {
+    letter-spacing: -0.5px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.stat-card {
+    border-left: 4px solid var(--primary);
+}
+
+.stat-card.success { border-left-color: var(--success); }
+.stat-card.warning { border-left-color: var(--warning); }
+.stat-card.danger { border-left-color: var(--danger); }
+
+.stat-value {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.project-card {
+    border-top: 4px solid var(--primary);
+}
+
+.badge-todo { background: #64748b; }
+.badge-in_progress { background: #3b82f6; }
+.badge-done { background: #10b981; }
+.badge-planning { background: #8b5cf6; }
+
+.priority-high { color: #ef4444; font-weight: 600; }
+.priority-medium { color: #f59e0b; font-weight: 600; }
+.priority-low { color: #10b981; font-weight: 600; }
+
+.progress {
+    height: 8px;
+    border-radius: 4px;
+}
+
+.task-item {
+    border-left: 3px solid #e2e8f0;
+    transition: border-color 0.2s;
+}
+
+.task-item.priority-high { border-left-color: #ef4444; }
+.task-item.priority-medium { border-left-color: #f59e0b; }
+.task-item.priority-low { border-left-color: #10b981; }
+
+.login-card {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    border-radius: 16px;
+    color: white;
+    padding: 2rem;
+}
+
+.chart-box {
+    height: 260px;
+    position: relative;
+}
+
+.table > :not(caption) > * > * {
+    vertical-align: middle;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #64748b;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    opacity: 0.4;
+}
